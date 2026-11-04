@@ -11,6 +11,8 @@ $cs_action = "";
 $static_class = "";
 $static_method = "";
 
+$monitoring = $_GET["monitoring"]; 
+
 if ($_GET["scl"]) {
 
         $static_class = $_GET["scl"];
@@ -93,7 +95,7 @@ if ($objme) {
                 // die("main-options for $Main_Page : ".var_export($options,true));
                 CmsMainPage::echoMainPage($MODULE, $Main_Page, $file_dir_name, $options);
         }
-        if (false and $objme->isSuperAdmin()) {
+        if ($monitoring and $objme->isSuperAdmin()) {
                 $Main_Page = "monitoring.php";
                 $My_Module = "sis";
                 unset($_POST);
