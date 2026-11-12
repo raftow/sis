@@ -410,7 +410,7 @@ class StudentBook extends SisObject
 
         protected function getPublicMethods()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $pbms = array();
 
             // $currSYObj = $this->getCurrentSchoolYear();
@@ -533,13 +533,13 @@ class StudentBook extends SisObject
 
         public function list_of_main_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
         public function list_of_approval_status_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
                 $arr_approvalStatus = array();
                 
                 $arr_approvalStatus["en"][1] = "waiting";

@@ -467,7 +467,7 @@ class SchoolClass extends SisObject
             }
         }
         
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($wtObj,$what,$lang);
     }
 
@@ -1468,7 +1468,7 @@ where wt.id = $week_template_id
 
     public function calcProf_id($what="value")
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($this->getProf(),$what,$lang);
     }
 

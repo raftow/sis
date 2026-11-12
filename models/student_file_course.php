@@ -548,7 +548,7 @@ class StudentFileCourse extends SisObject
 
     public function afterUpdate($id, $fields_updated, $disableAfterCommitDBEvent=false)
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
 
         list($error, $info, $war) = $this->updateStudentSessionWithMe($lang, $fields_updated);
 
@@ -1189,7 +1189,7 @@ class StudentFileCourse extends SisObject
 
     public function calcMainwork()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("mainwork_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");
@@ -1221,7 +1221,7 @@ class StudentFileCourse extends SisObject
 
         public function calcHomework()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("homework_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");
@@ -1250,7 +1250,7 @@ class StudentFileCourse extends SisObject
 
         public function calcHomework2()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("homework2_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");
@@ -1855,7 +1855,7 @@ class StudentFileCourse extends SisObject
 
         protected function getPublicMethods()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $pbms = array();
 
             // $currSYObj = $this->getCurrentSchoolYear();
@@ -2060,37 +2060,37 @@ class StudentFileCourse extends SisObject
 
         public function list_of_homework2_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStartAndSens()[$lang];
         }
 
         public function list_of_homework2_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
         public function list_of_homework_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSensRelative()[$lang];
         }
 
         public function list_of_homework_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
         public function list_of_mainwork_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
         public function list_of_mainwork_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 

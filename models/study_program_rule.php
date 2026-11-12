@@ -156,7 +156,7 @@ class StudyProgramRule extends SisObject{
 
         protected function getOtherLinksArray($mode,$genereLog=false,$step="all")      
         {
-             global $lang;
+             $lang = AfwLanguageHelper::getGlobalLanguage();
              // $objme = AfwSession::getUserConnected();
              // $me = ($objme) ? $objme->id : 0;
 
@@ -278,43 +278,43 @@ class StudyProgramRule extends SisObject{
 
         public function list_of_homework2_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStartAndSens()[$lang];
         }
 
         public function list_of_homework2_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
         public function list_of_homework_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSensRelative()[$lang];
         }
 
         public function list_of_homework_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
         public function list_of_mainwork_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
         public function list_of_study_program_type()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::studyProgramType()[$lang];
         }
 
         public function list_of_mainwork_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 

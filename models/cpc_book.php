@@ -313,7 +313,7 @@ class CpcBook extends SisObject{
 
         public static function getBookLocation($obj, $attribute, $offset=0)
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book_id = 0;
             $part_id = 0; // because sourat can start on part and finish on another //$this->getVal($attribute."_part_id");
             $chapter_id = $obj->getVal($attribute."_chapter_id");

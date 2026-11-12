@@ -231,7 +231,7 @@ class Student extends SisObject{
         
         public function getFormuleResult($attribute, $what='value') 
         {
-               global $lang, $file_dir_name;    
+               $lang = AfwLanguageHelper::getGlobalLanguage();    
                
                
                
@@ -263,7 +263,7 @@ class Student extends SisObject{
                         if($gdob)
                         {
                             $today = date("Y-m-d");
-                            $diff = diff_date($today,$gdob);
+                            $diff = AfwDateHelper::diff_date($today,$gdob);
                             $age = round(($diff/354.0)*1000)/1000;
                         }
                         else

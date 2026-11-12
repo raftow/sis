@@ -235,7 +235,7 @@ class StudentCourse extends SisObject
     /*
     public function afterUpdate($id, $fields_updated, $disableAfterCommitDBEvent=false)
     {
-        global $lang, $_SESSION;
+        
 
 
     public function list_of_year()

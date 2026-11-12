@@ -240,7 +240,7 @@ class StudentCourseProgram extends SisObject
 
     public function afterUpdate($id, $fields_updated, $disableAfterCommitDBEvent=false)
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
 
         if ($fields_updated['paid'] and $this->_isPaid()) {
             list($error, $info) = $this->genereStudentSessions($lang);

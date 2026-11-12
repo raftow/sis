@@ -31,13 +31,13 @@ class StudentSession extends SisObject{
         
         public static function list_of_coming_status_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
                return self::attendance_status(true)[$lang];
         }
         
         public static function list_of_exit_status_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
                return self::attendance_status(false)[$lang];
         }
         
@@ -79,7 +79,7 @@ class StudentSession extends SisObject{
 
         public function at_of_exit_status_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             
             $this->get_ssid_from_db();
 
@@ -115,7 +115,7 @@ class StudentSession extends SisObject{
         
         public function at_of_coming_status_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             
             $this->get_ssid_from_db();
             
@@ -300,7 +300,7 @@ class StudentSession extends SisObject{
          
         public function calcCourse_session($what="value")
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $csObj = $this->getCourseSession();
             
             if($what=="value") $return = $csObj ? $csObj->id : 0;
@@ -313,7 +313,7 @@ class StudentSession extends SisObject{
 
         public function calcSession_status_id($what="value")
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             // if($what=="decodeme") $what="value";
             $csObj = $this->getCourseSession();
             // die("$csObj session_status_id = ".$csObj->getVal("session_status_id"));
@@ -361,7 +361,7 @@ class StudentSession extends SisObject{
 
         public function calcMainwork()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("mainwork_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");
@@ -395,7 +395,7 @@ class StudentSession extends SisObject{
 
         public function calcHomework()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("homework_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");
@@ -426,7 +426,7 @@ class StudentSession extends SisObject{
 
         public function calcHomework2()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             $book = $this->het("homework2_start_book_id");
             if(!$book) return "لم يتم تحديد الكتاب";
             $chapter_name = $book->getVal("chapter_name");

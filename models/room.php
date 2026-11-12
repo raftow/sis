@@ -85,7 +85,7 @@ class Room extends SisObject{
                         $scObj = SchoolClass::loadByRoomId($school_year_id, $this->id);
                 
 
-                        global $lang;
+                        $lang = AfwLanguageHelper::getGlobalLanguage();
                         return AfwFormatHelper::decode_result($scObj,$what,$lang); 
                 }
 

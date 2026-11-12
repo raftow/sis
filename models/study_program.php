@@ -130,7 +130,7 @@ class StudyProgram extends SisObject{
 
         protected function getOtherLinksArray($mode,$genereLog=false,$step="all")      
         {
-             global $lang;
+             $lang = AfwLanguageHelper::getGlobalLanguage();
              // $objme = AfwSession::getUserConnected();
              // $me = ($objme) ? $objme->id : 0;
 
@@ -238,43 +238,43 @@ class StudyProgram extends SisObject{
 
         public function list_of_homework2_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workStartAndSens()[$lang];
         }
 
         public function list_of_homework2_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workStop()[$lang];
         }
 
         public function list_of_homework_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workSensRelative()[$lang];
         }
 
         public function list_of_homework_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workStop()[$lang];
         }
 
         public function list_of_mainwork_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workSens()[$lang];
         }
 
         public function list_of_study_program_type()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::studyProgramType()[$lang];
         }
 
         public function list_of_mainwork_stop()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::workStop()[$lang];
         }
 
@@ -366,13 +366,13 @@ class StudyProgram extends SisObject{
 
         public function list_of_homework_round_type()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::roundType()[$lang];
         }
 
         public function list_of_homework2_round_type()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return self::roundType()[$lang];
         }
 

@@ -40,7 +40,8 @@ class CpcCoursePlan extends SisObject{
         
         public function getFormuleResult($attribute, $what='value') 
         {
-            global $lang, $BOOKS_HTTP_PATH, $Main_Page;    
+            $lang = AfwLanguageHelper::getGlobalLanguage();
+            global $BOOKS_HTTP_PATH, $Main_Page;    
             $upld_path = AfwSession::config("uploads_http_path","");
                
 	       switch($attribute) 

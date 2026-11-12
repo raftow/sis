@@ -334,7 +334,7 @@ class StudentFile extends SisObject
 
     public function afterUpdate($id, $fields_updated, $disableAfterCommitDBEvent=false)
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
 
         // if($fields_updated['paid'] and $this->_isPaid())
         if ($fields_updated['class_name']) {
@@ -434,7 +434,7 @@ class StudentFile extends SisObject
                 $school_level_order
             );
         }
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($slObj,$what,$lang);
     }
 
@@ -448,7 +448,7 @@ class StudentFile extends SisObject
         {
             $cpsObj = CpcCourseProgramSchool::loadByMainIndex($course_program_id,$school_id);
         }
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($cpsObj,$what,$lang);
     }
 
@@ -459,7 +459,7 @@ class StudentFile extends SisObject
         if(!$school_level_id) return null;
         $level_class_order = $this->getVal('level_class_order');
         $lcObj = LevelClass::loadByMainIndex($school_level_id, $level_class_order);
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($lcObj,$what,$lang);
     }
 
@@ -476,7 +476,7 @@ class StudentFile extends SisObject
         $scObj = SchoolClass::loadByMainIndex($school_year_id, $level_class_id, $class_name);
         if(!$scObj) die("scObj is null for $school_year_id, $level_class_id, $class_name");
 
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($scObj,$what,$lang); 
     }
     public function completeStudentFile($options)

@@ -517,7 +517,7 @@ class CpcCourseProgram extends SisObject{
 
         protected function getPublicMethods()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
 
             $objme = AfwSession::getUserConnected();
             

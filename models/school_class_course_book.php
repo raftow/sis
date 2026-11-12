@@ -101,7 +101,7 @@ class SchoolClassCourseBook extends SisObject{
 
         public function list_of_main_sens()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 

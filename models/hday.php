@@ -97,7 +97,7 @@ class Hday extends SisObject{
 
         public static function list_of_wday_id()
         {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
                return self::wdays()[$lang];
         }
         

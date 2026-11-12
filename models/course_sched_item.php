@@ -115,13 +115,13 @@ class CourseSchedItem extends SisObject
 
       public function calcScc_prof_id($what = "value")
       {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return AfwFormatHelper::decode_result($this->getProf(), $what, $lang);
       }
 
       public function calcSchool_class_id($what = "value")
       {
-            global $lang;
+            $lang = AfwLanguageHelper::getGlobalLanguage();
             return AfwFormatHelper::decode_result($this->getSchoolClass(), $what, $lang);
       }
 

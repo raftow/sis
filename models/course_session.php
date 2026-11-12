@@ -506,7 +506,7 @@ class CourseSession extends SisObject
 
     public function getSpecificActions($step)
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
 
         $actions_tpl_arr = [];
 
@@ -567,7 +567,7 @@ class CourseSession extends SisObject
         
         
         $syObj = SchoolYear::loadByMainIndex($school_id, $year, $semester, 1);
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($syObj,$what,$lang);
     }
 
@@ -578,7 +578,7 @@ class CourseSession extends SisObject
         $year = $this->getVal('year');
         $semester = $this->getVal('semester');
         $syObj = SchoolYear::loadByMainIndex($school_id, $year, $semester, 1);
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($syObj,$what,$lang);
     }
     */
@@ -596,7 +596,7 @@ class CourseSession extends SisObject
         }
         else $slObj = null;
         
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($slObj,$what,$lang);
     }
 
@@ -613,7 +613,7 @@ class CourseSession extends SisObject
         }
         else $lcObj = null;
         
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($lcObj,$what,$lang);
         
     }
@@ -633,7 +633,7 @@ class CourseSession extends SisObject
             $level_class_id,
             $class_name
         );
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($scObj,$what,$lang);
     }
 
@@ -650,7 +650,7 @@ class CourseSession extends SisObject
         
         
         $sclcObj = SchoolClassCourse::loadByMainIndex($school_year_id, $level_class_id,$class_name, $course_id);
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         return AfwFormatHelper::decode_result($sclcObj,$what,$lang);
         /*
         if ($sclcObj) {

@@ -499,7 +499,7 @@ class School extends SisObject
 
     public function beforeMAJ($id, $fields_updated)
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         if (
             $fields_updated["school_name_ar"] or
             $fields_updated["address"] or
@@ -1256,7 +1256,7 @@ class School extends SisObject
 
     protected function getPublicMethods()
     {
-        global $lang;
+        $lang = AfwLanguageHelper::getGlobalLanguage();
         $pbms = array();
 
         // $currSYObj = $this->getCurrentSchoolYear();
