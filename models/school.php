@@ -1312,7 +1312,7 @@ class School extends SisObject
     }
 
 
-    public function list_of_genre_id()
+    public static function list_of_genre_id()
     {
         $list_of_items = array();
         if(AfwSession::config("enfisal_authorized",true))
@@ -1328,7 +1328,7 @@ class School extends SisObject
         return  $list_of_items;
     }
 
-    public function list_of_presence_mfk()
+    public static function list_of_presence_mfk()
     {
         $list_of_items = array();
         $list_of_items[1] = "حضوري";

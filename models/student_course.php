@@ -238,7 +238,7 @@ class StudentCourse extends SisObject
         
 
 
-    public function list_of_year()
+    public static function list_of_year()
     {
         $file_dir_name = dirname(__FILE__);
 
@@ -779,7 +779,7 @@ class StudentCourse extends SisObject
     }
 
 
-    public function list_of_genre_id()
+    public static function list_of_genre_id()
     {
         $list_of_items = array();
         $list_of_items[1] = "ذكر";

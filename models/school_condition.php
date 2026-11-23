@@ -212,7 +212,7 @@ class SchoolCondition extends SisObject
         return $return_mfk;
     }
 
-    public function list_of_eval_mfk()
+    public static function list_of_eval_mfk()
     {
         return Student::list_of_eval();
     }

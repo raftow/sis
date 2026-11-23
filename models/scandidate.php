@@ -83,7 +83,7 @@ class Scandidate extends SisObject{
                return "متقدم  : ".$this->getVal("full_name");
         }
         
-        public function list_of_year()
+        public static function list_of_year()
 	{
 		$file_dir_name = dirname(__FILE__);
                 
@@ -229,15 +229,15 @@ class Scandidate extends SisObject{
                 return SchoolYear::loadByMainIndex($this->getVal("school_id"),$this->getVal("year"));
         }
 
-        public function list_of_level() {
+        public static function list_of_level() {
                 return Student::list_of_level();
         }
 
-        public function list_of_eval() {
+        public static function list_of_eval() {
                 return Student::list_of_eval();
         }
 
-        public function list_of_moral() {
+        public static function list_of_moral() {
                 $list_of_items = array();
                 if(AfwSession::config("moral_poor",false))
                 {
@@ -251,7 +251,7 @@ class Scandidate extends SisObject{
                 return  $list_of_items;
         }
 
-        public function list_of_capacity() {
+        public static function list_of_capacity() {
                 $list_of_items = array();
                 $list_of_items[1] = "ضعيف جدا";
                 $list_of_items[2] = "ضعيف";
@@ -262,7 +262,7 @@ class Scandidate extends SisObject{
                 return  $list_of_items;
         }
 
-        public function list_of_presence() {
+        public static function list_of_presence() {
                 $list_of_items = array();
                 $list_of_items[1] = "حضوري";
                 $list_of_items[2] = "عن بعد";

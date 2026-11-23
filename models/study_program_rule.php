@@ -276,43 +276,43 @@ class StudyProgramRule extends SisObject{
             }    
 	    }
 
-        public function list_of_homework2_sens()
+        public static function list_of_homework2_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStartAndSens()[$lang];
         }
 
-        public function list_of_homework2_stop()
+        public static function list_of_homework2_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
-        public function list_of_homework_sens()
+        public static function list_of_homework_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSensRelative()[$lang];
         }
 
-        public function list_of_homework_stop()
+        public static function list_of_homework_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
-        public function list_of_mainwork_sens()
+        public static function list_of_mainwork_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
-        public function list_of_study_program_type()
+        public static function list_of_study_program_type()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::studyProgramType()[$lang];
         }
 
-        public function list_of_mainwork_stop()
+        public static function list_of_mainwork_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];

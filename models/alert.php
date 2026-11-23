@@ -150,7 +150,7 @@ class Alert extends SisObject{
 		return "";
 	}
         
-        public function list_of_year()
+        public static function list_of_year()
 	{
 		$file_dir_name = dirname(__FILE__);
                 

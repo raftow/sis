@@ -158,7 +158,7 @@ class StudentSession extends SisObject{
               return $arr_list_of_coming_status_id[$lang];
         }
         
-        public function list_of_year()
+        public static function list_of_year()
 	    {
 		    $file_dir_name = dirname(__FILE__);
                 
@@ -562,7 +562,7 @@ class StudentSession extends SisObject{
         }
 
 
-        public function list_of_mainwork_end_page_num()
+        public static function list_of_mainwork_end_page_num()
         {
             $part_id =    $this->getVal("mainwork_endt_part_id");
             $chapter_id = $this->getVal("mainwork_end_chapter_id");
@@ -570,7 +570,7 @@ class StudentSession extends SisObject{
             return StudentFileCourse::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_mainwork_start_page_num()
+        public static function list_of_mainwork_start_page_num()
         {
             $part_id =    $this->getVal("mainwork_start_part_id");
             $chapter_id = $this->getVal("mainwork_start_chapter_id");
@@ -578,7 +578,7 @@ class StudentSession extends SisObject{
             return StudentFileCourse::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework_end_page_num()
+        public static function list_of_homework_end_page_num()
         {
             $part_id =    $this->getVal("homework_end_part_id");
             $chapter_id = $this->getVal("homework_end_chapter_id");
@@ -586,7 +586,7 @@ class StudentSession extends SisObject{
             return StudentFileCourse::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework_start_page_num()
+        public static function list_of_homework_start_page_num()
         {
             $part_id =    $this->getVal("homework_start_part_id");
             $chapter_id = $this->getVal("homework_start_chapter_id");
@@ -594,7 +594,7 @@ class StudentSession extends SisObject{
             return StudentFileCourse::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework2_end_page_num()
+        public static function list_of_homework2_end_page_num()
         {
             $part_id =    $this->getVal("homework2_end_part_id");
             $chapter_id = $this->getVal("homework2_end_chapter_id");
@@ -602,7 +602,7 @@ class StudentSession extends SisObject{
             return StudentFileCourse::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework2_start_page_num()
+        public static function list_of_homework2_start_page_num()
         {
             $part_id =    $this->getVal("homework2_start_part_id");
             $chapter_id = $this->getVal("homework2_start_chapter_id");

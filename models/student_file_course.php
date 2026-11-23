@@ -571,7 +571,7 @@ class StudentFileCourse extends SisObject
         }
     }
 
-    public function list_of_year()
+    public static function list_of_year()
     {
         $file_dir_name = dirname(__FILE__);
 
@@ -1144,7 +1144,7 @@ class StudentFileCourse extends SisObject
     }
     
 
-    public function list_of_genre_id() { 
+    public static function list_of_genre_id() { 
         $list_of_items = array(); 
         $list_of_items[1] = "ذكر";
         $list_of_items[2] = "أنثى";
@@ -2009,7 +2009,7 @@ class StudentFileCourse extends SisObject
             return $result;
         }
 
-        public function list_of_mainwork_end_page_num()
+        public static function list_of_mainwork_end_page_num()
         {
             $part_id =    $this->getVal("mainwork_endt_part_id");
             $chapter_id = $this->getVal("mainwork_end_chapter_id");
@@ -2017,7 +2017,7 @@ class StudentFileCourse extends SisObject
             return self::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_mainwork_start_page_num()
+        public static function list_of_mainwork_start_page_num()
         {
             $part_id =    $this->getVal("mainwork_start_part_id");
             $chapter_id = $this->getVal("mainwork_start_chapter_id");
@@ -2025,7 +2025,7 @@ class StudentFileCourse extends SisObject
             return self::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework_end_page_num()
+        public static function list_of_homework_end_page_num()
         {
             $part_id =    $this->getVal("homework_end_part_id");
             $chapter_id = $this->getVal("homework_end_chapter_id");
@@ -2033,7 +2033,7 @@ class StudentFileCourse extends SisObject
             return self::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework_start_page_num()
+        public static function list_of_homework_start_page_num()
         {
             $part_id =    $this->getVal("homework_start_part_id");
             $chapter_id = $this->getVal("homework_start_chapter_id");
@@ -2041,7 +2041,7 @@ class StudentFileCourse extends SisObject
             return self::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework2_end_page_num()
+        public static function list_of_homework2_end_page_num()
         {
             $part_id =    $this->getVal("homework2_end_part_id");
             $chapter_id = $this->getVal("homework2_end_chapter_id");
@@ -2049,7 +2049,7 @@ class StudentFileCourse extends SisObject
             return self::list_of_page_nums($chapter_id, $part_id);
         }
 
-        public function list_of_homework2_start_page_num()
+        public static function list_of_homework2_start_page_num()
         {
             $part_id =    $this->getVal("homework2_start_part_id");
             $chapter_id = $this->getVal("homework2_start_chapter_id");
@@ -2058,37 +2058,37 @@ class StudentFileCourse extends SisObject
         }
 
 
-        public function list_of_homework2_sens()
+        public static function list_of_homework2_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStartAndSens()[$lang];
         }
 
-        public function list_of_homework2_stop()
+        public static function list_of_homework2_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
-        public function list_of_homework_sens()
+        public static function list_of_homework_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSensRelative()[$lang];
         }
 
-        public function list_of_homework_stop()
+        public static function list_of_homework_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];
         }
 
-        public function list_of_mainwork_sens()
+        public static function list_of_mainwork_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
-        public function list_of_mainwork_stop()
+        public static function list_of_mainwork_stop()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workStop()[$lang];

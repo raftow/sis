@@ -516,7 +516,7 @@ class SchoolYear extends SisObject
     }
 
 
-    public function list_of_school_year_type()
+    public static function list_of_school_year_type()
     {
         $arr_list = [];
         $arr_list[1] = "سنة دراسية";
@@ -526,7 +526,7 @@ class SchoolYear extends SisObject
         return $arr_list;
     }
 
-    public function list_of_year()
+    public static function list_of_year()
     {
         
         list($hijri_year, $mm, $dd) = AfwDateHelper::currentHijriDate('hlist');

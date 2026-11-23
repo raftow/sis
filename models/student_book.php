@@ -466,7 +466,7 @@ class StudentBook extends SisObject
             
         
 
-        public function list_of_main_page_num()
+        public static function list_of_main_page_num()
         {
             $part_id =    $this->getVal("main_part_id");
             $chapter_id = $this->getVal("main_chapter_id");
@@ -531,13 +531,13 @@ class StudentBook extends SisObject
         
 
 
-        public function list_of_main_sens()
+        public static function list_of_main_sens()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
             return StudyProgram::workSens()[$lang];
         }
 
-        public function list_of_approval_status_id()
+        public static function list_of_approval_status_id()
         {
             $lang = AfwLanguageHelper::getGlobalLanguage();
                 $arr_approvalStatus = array();

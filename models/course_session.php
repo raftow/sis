@@ -102,7 +102,7 @@ class CourseSession extends SisObject
         return "$course ← $lvl ← $class_name : [$session_date $session_start_time] ($session_status_id)";
     }
 
-    public function list_of_year()
+    public static function list_of_year()
     {
         $file_dir_name = dirname(__FILE__);
 

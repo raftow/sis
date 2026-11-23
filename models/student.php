@@ -1368,7 +1368,7 @@ class Student extends SisObject{
         }
         
 
-        public function list_of_genre_id() { 
+        public static function list_of_genre_id() { 
             $list_of_items = array(); 
             $list_of_items[1] = "ذكر";
             $list_of_items[2] = "أنثى";
