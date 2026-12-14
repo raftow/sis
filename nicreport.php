@@ -4,9 +4,7 @@
  */
 $file_dir_name = dirname(__FILE__);
 
-require_once("$file_dir_name/../external/db.php");
-// old include of afw.php
-require_once("$file_dir_name/../lib/afw/modes/afw_config.php");
+require_once("$file_dir_name/../config/global_config.php");
 
 $query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt group by rating, substr(test_date,1,4);";
 
