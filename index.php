@@ -108,7 +108,7 @@ if ($objme) {
                 // die("main-options for $Main_Page : ".var_export($options,true));
                 CmsMainPage::echoMainPage($MODULE, $Main_Page, $file_dir_name, $options);
         } elseif ($nicreport and $objme->isSuperAdmin()) {
-                $Main_Page = "nic.php";
+                $Main_Page = "nicreport.php";
                 $My_Module = "sis";
                 unset($_POST);
                 unset($_GET);
