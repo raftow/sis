@@ -12,6 +12,7 @@ $static_class = "";
 $static_method = "";
 
 $monitoring = $_GET["monitoring"]; 
+$nicreport = $_GET["nicreport"]; 
 
 if ($_GET["scl"]) {
 
@@ -97,6 +98,17 @@ if ($objme) {
         }
         if ($monitoring and $objme->isSuperAdmin()) {
                 $Main_Page = "monitoring.php";
+                $My_Module = "sis";
+                unset($_POST);
+                unset($_GET);
+                $studentMe = null;
+
+                // require("$file_dir_name/../lib/afw/afw_main_page.php");
+                $options = CmsMainPage::getDefaultOptions($Main_Page);
+                // die("main-options for $Main_Page : ".var_export($options,true));
+                CmsMainPage::echoMainPage($MODULE, $Main_Page, $file_dir_name, $options);
+        } elseif ($nicreport and $objme->isSuperAdmin()) {
+                $Main_Page = "nic.php";
                 $My_Module = "sis";
                 unset($_POST);
                 unset($_GET);
