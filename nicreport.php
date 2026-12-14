@@ -40,7 +40,7 @@ $header_trad["nb"] = "عدد الطلاب";
 $header_trad["rating"] = "الدرجة";
 $header_trad["year"] = "السنة";
 
-$out_scr .= AfwSimpleStatsHelper::genereCrossStatsHtml("nic3", $query_1, "deacross", $stats_config, $header_trad);
+$out_scr .= AfwSimpleStatsHelper::genereCrossStatsHtml("nic3pt", $query_1, "deacross", $stats_config, $header_trad);
 
 
 ?>
