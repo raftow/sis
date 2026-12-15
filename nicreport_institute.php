@@ -33,8 +33,11 @@ $header_trad0["nb"] = "عدد المعاهد الأهلية";
 $out_scr .= "<h1>إحصائيات عدد المعاهد الأهلية حسب المنطقة</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-/*
-$query_0 = "select substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt group by substr(test_date,1,4);";
+
+$query_0 = "select r.name_ar as region_name, c.name_ar as city_name, count(*) as nb from institute i 
+                    left join region r on r.code = i.region_code
+                    left join city c on c.code = i.city_code
+              group by r.name_ar;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
@@ -43,7 +46,8 @@ $stats_config = array(
             "COL_SUM" => true,
             "GROUP_SEP" => ".",
             "GROUP_COLS" => array(
-                0 => array("COLUMN" => "year", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                0 => array("COLUMN" => "region_name", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                0 => array("COLUMN" => "city_name", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
             ),
             
             "DISPLAY_COLS" => array(
@@ -60,13 +64,14 @@ $stats_config = array(
 
 $header_trad0 = [];        
 
-$header_trad0["year"] = "السنة";
-$header_trad0["nb"] = "عدد الطلاب";
+$header_trad0["region_name"] = "المنطقة";
+$header_trad0["city_name"] = "المدينة";
+$header_trad0["nb"] = "عدد المعاهد الأهلية";
 
-$out_scr .= "<h1>نتائج الاختبارات للدبلوم حسب السنة</h1><br>";
+$out_scr .= "<h1>إحصائيات عدد المعاهد الأهلية حسب المدينة</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt group by rating, substr(test_date,1,4);";
+/*$query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt group by rating, substr(test_date,1,4);";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
