@@ -122,7 +122,7 @@ $stats_config = array(
         );
 
 $header_trad["duration"] = "مدة الدبلوم بالسنة";
-$header_trad["diploma_type"] = "نوع الدبلوم";
+// $header_trad["diploma_type"] = "نوع الدبلوم";
 
 $answerTableArr = [];
 $periodArr = [1, 1.5, 2.5];
