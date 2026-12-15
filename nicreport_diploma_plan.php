@@ -130,5 +130,10 @@ $periodArr = [1, 1.5, 2.5];
 foreach($periodArr as $period) {
     $answerTableArr["duration"][$period] = $period." سنة";
 }
+
+$answerTableArr["diploma_type"]["برنامج تأهيلي"] = "برنامج تأهيلي";
+$answerTableArr["diploma_type"]["دبلوم مشارك"] = "دبلوم مشارك";
+$answerTableArr["diploma_type"]["دبلوم"] = "دبلوم";
+
 $out_scr .="<h1> عدد خطط الدبلوم حسب المدة ونوع الدبلوم</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereCrossStatsHtml("nic3pt", $query_1, "dpcross", $stats_config, $header_trad, [], $answerTableArr);
