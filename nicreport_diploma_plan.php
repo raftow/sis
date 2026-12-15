@@ -29,7 +29,7 @@ $out_scr .= "<h1>إحصائية عدد خطط الدبلوم</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 $query_0 = "select diploma_type, count(*) as nb from diploma_plan dp
-              group diploma_type;";
+              group by diploma_type;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
