@@ -1,6 +1,6 @@
 <?php
 $query_0 = "select r.name_ar as region_name, count(*) as nb from institute i 
-                    left join region r on r.region_code = i.region_code
+                    left join region r on r.code = i.region_code
               group by r.name_ar;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
