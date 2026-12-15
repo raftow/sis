@@ -34,9 +34,13 @@ $stats_config = array(
 
 
         );
-$header_trad["rating"] = "الدرجة";
-$out_scr .="<h1>نتائج الاختبارات للدبلوم</h1><br>";
-$out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad);
+
+$header_trad0 = [];        
+
+$header_trad0["nb"] = "عدد الطلاب";
+$header_trad0["rating"] = "الدرجة";
+$out_scr .= "<h1>نتائج الاختبارات للدبلوم</h1><br>";
+$out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 
 $query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt group by rating, substr(test_date,1,4);";
 $stats_config = array(
