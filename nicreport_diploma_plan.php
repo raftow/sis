@@ -95,7 +95,7 @@ $header_trad0["nb"] = "عدد خطط الدبلوم";
 $out_scr .= "<h1>إحصائيات عدد خطط الدبلوم حسب مدة الدبلوم</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_1 = "select duration, diploma_type, count(*) as nb from diploma_exam_attempt group by duration, diploma_type;";
+$query_1 = "select duration, diploma_type, count(*) as nb from diploma_plan group by duration, diploma_type;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
