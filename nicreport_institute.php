@@ -1,5 +1,5 @@
 <?php
-$query_0 = "select count(*) as nb from institute i;";
+$query_0 = "select count(*) as nb from institute i where LastOperation != 'D' ";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
@@ -30,6 +30,7 @@ $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $hea
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 $query_0 = "select r.name_ar as region_name, count(*) as nb from institute i 
                     left join region r on r.code = i.region_code
+            where i.LastOperation != 'D' 
               group by r.name_ar;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
@@ -66,6 +67,7 @@ $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $hea
 $query_0 = "select r.name_ar as region_name, c.name_ar as city_name, count(*) as nb from institute i 
                     left join region r on r.code = i.region_code
                     left join city c on c.code = i.city_code
+            where i.LastOperation != 'D'         
               group by r.name_ar, c.name_ar;";
 $stats_config = array(
             "FOOTER_TITLES" => true,

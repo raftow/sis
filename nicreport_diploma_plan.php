@@ -1,5 +1,5 @@
 <?php
-$query_0 = "select count(*) as nb from diploma_plan;";
+$query_0 = "select count(*) as nb from diploma_plan where LastOperation != 'D' ";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
@@ -28,7 +28,7 @@ $header_trad0["nb"] = "عدد خطط الدبلوم";
 $out_scr .= "<h1>إحصائية عدد خطط الدبلوم</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_0 = "select diploma_type, count(*) as nb from diploma_plan dp
+$query_0 = "select diploma_type, count(*) as nb from diploma_plan dp where LastOperation != 'D' 
               group by diploma_type;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
@@ -62,7 +62,7 @@ $out_scr .= "<h1>إحصائيات عدد خطط الدبلوم حسب نوع ا�
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-$query_0 = "select duration, count(*) as nb from diploma_plan dp 
+$query_0 = "select duration, count(*) as nb from diploma_plan dp where LastOperation != 'D' 
               group by duration;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
@@ -95,7 +95,8 @@ $header_trad0["nb"] = "عدد خطط الدبلوم";
 $out_scr .= "<h1>إحصائيات عدد خطط الدبلوم حسب مدة الدبلوم</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_1 = "select duration, diploma_type, count(*) as nb from diploma_plan group by duration, diploma_type;";
+$query_1 = "select duration, diploma_type, count(*) as nb from diploma_plan where LastOperation != 'D' 
+ group by duration, diploma_type;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
