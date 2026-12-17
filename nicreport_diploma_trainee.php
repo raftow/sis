@@ -96,13 +96,16 @@ $stats_config = array(
 // $header_trad["status"] = "الحالة الأكاديمية";
 $header_trad["year"] = "سنة التسجيل";
 
+
+$answerTableArr = [];
+
 $answerTableArr["status"]["terminated"] = "مُنهى - terminated";
 $answerTableArr["status"]["transferred"] = "منقول - transferred";
 $answerTableArr["status"]["continuous"] = "مستمر";
 $answerTableArr["status"]["graduated"] = "متخرّج";
 
 
-$answerTableArr = [];
+
 
 for($yy=2000; $yy<=2026; $yy++) {
         $answerTableArr["year"][$yy] = "سنة ".$yy;
