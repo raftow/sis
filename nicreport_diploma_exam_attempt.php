@@ -93,8 +93,8 @@ $stats_config = array(
 
 
 // $header_trad["nb"] = "عدد الطلاب";
-$header_trad["rating"] = "الدرجة";
-// $header_trad["year"] = "السنة";
+// $header_trad["rating"] = "الدرجة";
+$header_trad["year"] = "السنة";
 
 $answerTableArr = [];
 
