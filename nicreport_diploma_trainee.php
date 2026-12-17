@@ -72,10 +72,11 @@ $stats_config = array(
             "COL_SUM" => true,
             "GROUP_SEP" => ".",
             "GROUP_COLS" => array(
-                0 => array("COLUMN" => "status", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
-                1 => array("COLUMN" => "year", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                
+                0 => array("COLUMN" => "year", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                1 => array("COLUMN" => "status", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
             ),
-            "CROSS_STATS_COLS" => ["row" => "status", "col" => "year", "val" => 'nb'],
+            "CROSS_STATS_COLS" => ["row" => "year", "col" => "status", "val" => 'nb'],
 
             "DISPLAY_COLS" => array(
                 "nb" => array("COLUMN" => "nb", "SHOW-NAME" => "nb", "ROW_SUM" => true, "COL_SUM" => true),
@@ -92,8 +93,14 @@ $stats_config = array(
 
 
 // $header_trad["nb"] = "عدد الطلاب";
-$header_trad["status"] = "الحالة الأكاديمية";
-// $header_trad["year"] = "سنة التسجيل";
+// $header_trad["status"] = "الحالة الأكاديمية";
+$header_trad["year"] = "سنة التسجيل";
+
+$answerTableArr["status"]["terminated"] = "مُنهى - terminated";
+$answerTableArr["status"]["transferred"] = "منقول - transferred";
+$answerTableArr["status"]["continuous"] = "مستمر";
+$answerTableArr["status"]["graduated"] = "متخرّج";
+
 
 $answerTableArr = [];
 
