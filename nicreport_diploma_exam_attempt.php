@@ -31,7 +31,7 @@ $header_trad0["nb"] = "عدد الطلاب";
 $out_scr .= "<h1>نتائج الاختبارات للدبلوم حسب الدرجة</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_0 = "select substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt where LastOperation != 'D' order by test_date asc group by substr(test_date,1,4);";
+$query_0 = "select substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt where LastOperation != 'D' group by substr(test_date,1,4) order by substr(test_date,1,4) asc;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
@@ -63,7 +63,7 @@ $header_trad0["nb"] = "عدد الطلاب";
 $out_scr .= "<h1>نتائج الاختبارات للدبلوم حسب السنة</h1><br>";
 $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $header_trad0);
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-$query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt where LastOperation != 'D' order by test_date asc group by rating, substr(test_date,1,4);";
+$query_1 = "select rating, substr(test_date,1,4) as year, count(*) as nb from diploma_exam_attempt where LastOperation != 'D' group by rating, substr(test_date,1,4) order by substr(test_date,1,4) asc;";
 $stats_config = array(
             "FOOTER_TITLES" => true,
             "FOOTER_SUM" => true,
