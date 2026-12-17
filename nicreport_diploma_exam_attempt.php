@@ -72,10 +72,11 @@ $stats_config = array(
             "COL_SUM" => true,
             "GROUP_SEP" => ".",
             "GROUP_COLS" => array(
-                0 => array("COLUMN" => "rating", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
-                1 => array("COLUMN" => "year", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                0 => array("COLUMN" => "year", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                1 => array("COLUMN" => "rating", "DISPLAY-FORMAT" => "val", "FOOTER_SUM_TITLE" => "الإجمــالـي"),
+                
             ),
-            "CROSS_STATS_COLS" => ["row" => "rating", "col" => "year", "val" => 'nb'],
+            "CROSS_STATS_COLS" => ["row" => "year", "col" => "rating", "val" => 'nb'],
 
             "DISPLAY_COLS" => array(
                 "nb" => array("COLUMN" => "nb", "SHOW-NAME" => "nb", "ROW_SUM" => true, "COL_SUM" => true),
