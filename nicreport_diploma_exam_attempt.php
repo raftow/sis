@@ -98,6 +98,15 @@ $header_trad["rating"] = "الدرجة";
 
 $answerTableArr = [];
 
+
+$answerTableArr["rating"]["جيد"] = "جيد";
+$answerTableArr["rating"]["ممتاز"] = "ممتاز";
+$answerTableArr["rating"]["جيد جدا"] = "جيد جدا";
+$answerTableArr["rating"]["مقبول"] = "مقبول";
+$answerTableArr["rating"]["غير محدد"] = "غير محدد";
+$answerTableArr["rating"]["راسب"] = "راسب";
+$answerTableArr["rating"]["---"] = "---";
+
 for($yy=2000; $yy<=2026; $yy++) {
         $answerTableArr["year"][$yy] = "سنة ".$yy;
 }
