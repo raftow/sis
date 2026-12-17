@@ -30,7 +30,7 @@ $out_scr .= AfwSimpleStatsHelper::genereSimpleStatsHtml("nic3pt", $query_0, $hea
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 $query_0 = "select substr(graduation_date,1,4) as year, count(*) as nb from diploma_trainee 
             where LastOperation != 'D' 
-              and status = 'graduated';  
+              and status = 'graduated'
             group by substr(graduation_date,1,4);";
 $stats_config = array(
             "FOOTER_TITLES" => true,
